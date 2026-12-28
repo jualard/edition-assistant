@@ -2,6 +2,18 @@
 
 Todos los cambios notables de este proyecto se documentan en este archivo.
 
+## [v1.7.1] - 2026-12-21
+### Añadido
+- Script `agregar_exclusion.bat` para añadir automáticamente la carpeta del programa, el ejecutable y `%TEMP%` a las exclusiones de Windows Defender.
+- `build.bat` ahora copia `agregar_exclusion.bat` a `dist\` junto a `EditionAssistant.exe` antes de finalizar.
+
+### Documentado
+- Sección de solución de problemas de Windows Defender / antivirus en `README.md`.
+- Nota sobre el comportamiento del ejecutable sin cambios funcionales respecto a `v1.7.0`.
+
+### Notas
+- El binario `.exe` no cambia su lógica de activación; esta versión es de empaquetado y distribución.
+
 ## [v1.7.0] - 2026-12-21
 ### Añadido
 - Switch tipo píldora (`ES` / `EN`) en la cabecera para cambiar de idioma con un clic.

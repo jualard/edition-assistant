@@ -1,7 +1,7 @@
 # Asistente de Edición · Edition Assistant
 
 **Autor:** Jualard  
-**Versión actual:** v1.7.0  
+**Versión actual:** v1.7.1  
 **Licencia:** MIT
 
 Utilidad de escritorio para Windows 10 y 11 que permite **diagnosticar el estado de licencia**, **crear puntos de restauración**, **actualizar la edición** y **activar Windows / Office** mediante scripts locales empaquetados dentro del propio ejecutable.
@@ -44,6 +44,17 @@ Utilidad de escritorio para Windows 10 y 11 que permite **diagnosticar el estado
 - Windows 10 / 11 (para el `.exe` compilado)
 - Python 3.10+ (solo para ejecutar desde código o compilar)
 - Permisos de administrador
+
+---
+
+## Windows Defender / Antivirus
+
+Si Windows Defender elimina `EditionAssistant.exe` o bloquea `MAS_AIO.cmd` al ejecutar los pasos de activación:
+
+1. Ejecuta `agregar_exclusion.bat` como administrador (una sola vez).
+2. O añade manualmente la carpeta del programa, `EditionAssistant.exe` y `%TEMP%` a las exclusiones de Defender.
+
+`build.bat` copia automáticamente `agregar_exclusion.bat` a `dist\` al compilar.
 
 ---
 

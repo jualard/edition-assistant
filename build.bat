@@ -80,6 +80,10 @@ if errorlevel 1 (
 
 echo [6/6] Verificando salida...
 if exist "dist\EditionAssistant.exe" (
+    if exist "agregar_exclusion.bat" (
+        copy /y "agregar_exclusion.bat" "dist\agregar_exclusion.bat" >nul
+        echo Copiado agregar_exclusion.bat a dist\
+    )
     echo.
     echo ============================================
     echo   LISTO: dist\EditionAssistant.exe
